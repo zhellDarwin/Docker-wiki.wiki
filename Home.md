@@ -25,7 +25,9 @@
 
 2.After docker file generated use this command to build the image
 
-> docker build -t \<image name> .
+```
+docker build -t <image name> .
+```
 
 (dot is important because it refers the docker file in the current folder)
 `-t` is flag variable for tag 
@@ -40,7 +42,10 @@ I had two issue with react scripts
 **Solution**: Move to react scripts v3.4.0
 
 Run the image using 
-zz> docker run -d -p \<host port>:\<expose port>  \<image name>
+
+```
+docker run -d -p <host port>:<expose port>  <image name>
+```
 
 ![image](https://github.com/zhellDarwin/Docker-wiki/blob/master/Images/6.png)
 
@@ -64,10 +69,12 @@ RUN npm cache clean --force \
 CMD http-server /usr/src/app/dist --proxy http://localhost:8080?
 ```
 Commands to run
-> docker build -t \<tagname> --build-arg build_mode=stage_build .
-
-> docker run -d -p 8080:8080 \<tagname>
-
+```
+docker build -t <tagname> --build-arg build_mode=stage_build .
+```
+```
+docker run -d -p 8080:8080 <tagname>
+```
 #### .Netcore(Dockerfile):
 
 1. Create a docker file for your project using  Visual Studio
@@ -78,10 +85,12 @@ Commands to run
 
 ![image](https://github.com/zhellDarwin/Docker-wiki/blob/master/Images/7.png) 
 
-> docker build -t \<image name> -f “\<path to the docker file>”
-
-> docker run -d -p \<host port>:\<expose port> \<image name>
-
+```
+docker build -t <image name> -f “<path to the docker file>”
+```
+```
+docker run -d -p <host port>:<expose port> <image name>
+```
 `-d` is for detach mode (your terminal will be closed after container get started)
 
 **Note** :
@@ -124,8 +133,9 @@ services:
 ```
 
 To run this  
-> docker compose up
-
+```
+docker compose up
+```
 
 
 
