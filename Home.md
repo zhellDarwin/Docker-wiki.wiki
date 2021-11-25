@@ -64,9 +64,9 @@ RUN npm cache clean --force \
 CMD http-server /usr/src/app/dist --proxy http://localhost:8080?
 ```
 Commands to run
-> docker build -t <tagname> --build-arg build_mode=stage_build .
+> docker build -t \<tagname> --build-arg build_mode=stage_build .
 
-> docker run -d -p 8080:8080 <tagname>
+> docker run -d -p 8080:8080 \<tagname>
 
 #### .Netcore(Dockerfile):
 
@@ -78,9 +78,9 @@ Commands to run
 
 ![image](https://drive.google.com/uc?export=view&id=1xnrGxTKP98DCy2K819q9cUbo53aLn1u-) 
 
-> docker build -t <image name> -f “<path to the docker file>”
+> docker build -t \<image name> -f “\<path to the docker file>”
 
-> docker run -d -p <host port>:<expose port> <image name>
+> docker run -d -p \<host port>:\<expose port> \<image name>
 
 `-d` is for detach mode (your terminal will be closed after container get started)
 
