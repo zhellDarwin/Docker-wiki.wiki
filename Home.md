@@ -2,7 +2,7 @@
 
 #### Pre-requisites:
 1. Docker installed on your machine
-2.  Docker extension installed on your vs code
+2. Docker extension installed on your vs code
 
 [To know more about Docker](https://docker-curriculum.com)
 
@@ -15,13 +15,13 @@
   - Provide port in which the project listens
   - Select compose file if you need for your project
 
-![image](https://drive.google.com/uc?export=view&id=1NpaVBLQej2gt6Xr7_HXdd_hPsKq_vl2F)
+![image](https://github.com/zhellDarwin/Docker-wiki/blob/master/Images/1.png)
 
-![image](https://drive.google.com/uc?export=view&id=1gkVcp5M_VSUDWuiAwZILd0rwC8TxXGmG)
+![image](https://github.com/zhellDarwin/Docker-wiki/blob/master/Images/2.png)
 
-![image](https://drive.google.com/uc?export=view&id=1k2tjC7t-5-y1nIx15r7fX1Rw6xuT91UI)
+![image](https://github.com/zhellDarwin/Docker-wiki/blob/master/Images/3.png)
 
-![image](https://drive.google.com/uc?export=view&id=1cb3vj4i1HSdozTU4X7DRlqQARMACQUWd)
+![image](https://github.com/zhellDarwin/Docker-wiki/blob/master/Images/4.png)
 
 2.After docker file generated use this command to build the image
 
@@ -31,7 +31,7 @@
 `-t` is flag variable for tag 
 Without `-t` docker will put some random names to the images
 
-![image](https://drive.google.com/uc?export=view&id=11_3PAcunB9miuzyt487cSavZzojpcNkM)
+![image](https://github.com/zhellDarwin/Docker-wiki/blob/master/Images/5.png)
 
 I had two issue with react scripts 
 1. React scripts are not found even though it is available in the node modules .
@@ -40,9 +40,9 @@ I had two issue with react scripts
 **Solution**: Move to react scripts v3.4.0
 
 Run the image using 
-> docker run -d -p \<host port>:\<expose port>  \<image name>
+zz> docker run -d -p \<host port>:\<expose port>  \<image name>
 
-![image](https://drive.google.com/uc?export=view&id=1-uHzobhKdGMgbD3063GfHaYNjWjnnEtP)
+![image](https://github.com/zhellDarwin/Docker-wiki/blob/master/Images/6.png)
 
 Check whether the container is running are not by going to `localhost:<host port>`
 
@@ -76,7 +76,7 @@ Commands to run
 
 
 
-![image](https://drive.google.com/uc?export=view&id=1xnrGxTKP98DCy2K819q9cUbo53aLn1u-) 
+![image](https://github.com/zhellDarwin/Docker-wiki/blob/master/Images/7.png) 
 
 > docker build -t \<image name> -f “\<path to the docker file>”
 
